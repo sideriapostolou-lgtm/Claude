@@ -1,5 +1,16 @@
 # Operating ownership, work queue and shared inbox
 
+## Owner retirement order — December 16, 2026, 6:28 PM PST
+
+The owner has retired the former Boss/Nightcrawler auto-trader and requested preservation for **Candl** (correcting the earlier Snipr destination). This supersedes older standing work orders to improve, recover, redeploy, resume or scale this retired bot. Preserve the history and unfinished evidence; do not interpret archived tasks as permission to restart work or trading. Codex owns this retirement record; this session changes only this file and WORKLOG in the public repository.
+
+- **Recurring usage stopped:** Kalshi daily status automation `6acf7c1bfbb88191bcf3837cca549542` is disabled and verified paused. TJR/MNQ follow-up was already paused; recorder checkpoint already disabled/finished. No replacement automation or recurring retry was created. Unrelated projects and schedules are outside this retirement.
+- **Accessible knowledge preserved privately for Candl:** source history at `81ffe240ed2559c40b49ad4555fff6e7538ca6bf`, additional local work, research/negative findings, historical evidence, checksums and restoration instructions were saved and verified. Private archive contents and personal handoff material are not published here. This is a durable reference, not proof that Candl has imported a trained model or the complete production database.
+- **Shutdown/export remains BLOCKED by access:** Railway connector failed December 16, 6:20:37 PM PST with `UNAUTHORIZED — This app connection requires reauthentication. Reconnect the app and try again.` Existing CLI failed at 6:21:15 PM PST with `Unauthorized. Please login with railway login`. No production stop or full database/volume export succeeded. Current trading state, outstanding venue orders and exposure are unverified. Original private handoff attachment bundles are also unavailable at their former paths.
+- **One-time next step, on restored access:** honor the existing owner stop instruction for both bot and recorder, verify stopped deployments and venue-side bot orders/exposure, and export coherent private volume/database evidence including relevant WAL/journals, learner state, tapes and recorder segments. Do not delete volumes, reset losses or budgets, reactivate real money, consume sealed TEST, or create another timer. Legacy external Claude Routines remain unverified and must not be assumed controlled by the disabled ChatGPT task.
+
+Older queue entries below remain historical evidence. Open shutdown/export gaps are not marked complete, and research validation milestones are not invented by retirement.
+
 **Current owner decision:** Codex owns integration, the town and operating records. Claude's October16
 addendum reports assistance on request. This file is the shared inbox for actual workers; read it at task
 start and before publication. It is not proof that an agent is continuously working or that an external
