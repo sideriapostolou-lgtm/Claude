@@ -1,5 +1,17 @@
 # Operating ownership, work queue and shared inbox
 
+## Retirement completion update — December 16, 2026, 6:44 PM PST
+
+**Shutdown completed; data export remains incomplete.** Owner-approved retirement has been applied to both old services. Authenticated Railway readback at **6:44:29 PM PST** shows bot and recorder OFFLINE with no active deployments. Bot deployment `003e78dd-2aa7-463d-873c-14c00ce4a68b` reached REMOVED at **6:42:07.536 PM PST**; recorder `8453f919-b891-4aa7-8478-6fcf6b9c24ee` at **6:42:37.152 PM PST**. Both repository deployment sources were disconnected and independently verified absent. Future pushes to the former source branches cannot automatically deploy these services.
+
+- Daily Kalshi automation remains disabled/paused; previously paused TJR and disabled recorder checkpoint remain off. The visible Railway project/environment automation list is empty; teammate-owned/external Claude routines are not thereby verified. No replacement schedule or automatic retry was created.
+- Both original 5,000 MB volumes remain attached and were not deleted. Accessible source/history and evidence, plus shutdown receipts and the blocked-export plan, are preserved privately for Candl. Retained volumes may still incur storage charges; this is not a claim of zero account costs.
+- CLI authentication succeeded after the owner's approval. Full production export is blocked by SSH/SFTP `ssh.railway.com:22` returning Connection refused, exit 255. No production files were downloaded or application writers frozen. Manual backups were refused because the workspace is not Pro; nothing was backed up or changed by those requests. No paid upgrade occurred.
+- **Remaining, on request only:** a supported working transfer path and inert maintenance environment for coherent DB/WAL/journal, learner and recorder exports; current venue orders/exposure reconciliation; unavailable original private handoff bundles. Never run the trading command to recover data. Retain original volumes until a verified private copy exists. Shutdown does not establish venue flatness or cancel filled positions.
+- This session changes only COORDINATION and WORKLOG in this public repository. No credential values, private archive contents or private destination links are published. No Candl runtime/model ingestion, trading restart, cap increase, loss reset or new deployment is claimed.
+
+The 6:28 PM entry below is preserved as an audit trail; its authentication/shutdown blocker is superseded by this update. The owner retirement order continues to override older operating work orders.
+
 ## Owner retirement order — December 16, 2026, 6:28 PM PST
 
 The owner has retired the former Boss/Nightcrawler auto-trader and requested preservation for **Candl** (correcting the earlier Snipr destination). This supersedes older standing work orders to improve, recover, redeploy, resume or scale this retired bot. Preserve the history and unfinished evidence; do not interpret archived tasks as permission to restart work or trading. Codex owns this retirement record; this session changes only this file and WORKLOG in the public repository.
